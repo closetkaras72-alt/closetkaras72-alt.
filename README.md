@@ -1,6 +1,6 @@
 ## Hi, I’m Kasarachi Chikezie 👋
 
-No-Code AI Automation Specialist
+AI Automation Specialist
 
 I design intelligent automation workflows that help businesses reduce repetitive tasks, streamline operations and improve productivity.
 
