@@ -1,4 +1,39 @@
-## Hi there 👋
+## Hi, I’m Kasarachi Chikezie 👋
+
+No-Code AI Automation Specialist
+
+I design intelligent automation workflows that help businesses reduce repetitive tasks, streamline operations and improve productivity.
+
+👩‍💻 About Me
+
+I’m an aspiring AI Automation Specialist focused on building practical no-code solutions for businesses.
+
+My interests include workflow automation, AI integration, customer support automation and business process improvement.
+
+🛠️ Skills & Tools
+
+* Notion – Content and database management
+* Make – Workflow automation
+* ChatGPT – AI-powered content and responses
+* GitHub – Project documentation and version control
+* Prompt Engineering
+* CRM Management
+* Business Process Automation
+
+🚀 Projects
+
+* AI-Powered Content Planning System — In Development
+* Customer Enquiry Automation — Planned
+* Lead Management Automation — Planned
+
+📫 Connect With Me
+
+* LinkedIn: https://www.linkedin.com/in/kasarachi-chikezie-39b307270/
+* Email: closetkaras72@gmail.com
+
+⸻
+
+Learning, building and creating smarter business workflows with AI. 👋
 
 <!--
 **closetkaras72-alt/closetkaras72-alt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
