@@ -4,9 +4,8 @@ AI Automation Specialist
 
 I design intelligent automation workflows that help businesses reduce repetitive tasks, streamline operations and improve productivity.
 
-👩‍💻 About Me
-
-I’m an aspiring AI Automation Specialist focused on building practical no-code solutions for businesses.
+👩‍💻 About me
+I’m an AI Automation Specialist focused on building practical no-code solutions for businesses.
 
 My interests include workflow automation, AI integration, customer support automation and business process improvement.
 
@@ -30,6 +29,7 @@ My interests include workflow automation, AI integration, customer support autom
 
 * LinkedIn: https://www.linkedin.com/in/kasarachi-chikezie-39b307270/
 * Email: closetkaras72@gmail.com
+* Phone: 09022740597
 
 ⸻
 
